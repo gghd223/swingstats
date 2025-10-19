@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "username": "gghd223",
+      "password": "scrypt:32768:8:1$enQwGkmVL9Bd0RRb$c2fead147a25023daa3cf0340ed5a2b6dbd5733ad9df4f34a6ebf835dec9e352363ad09f0d847b1e59c533a0ede1b5d2689648f8236e96346a2fc52f87000ca7"
+    },
+    {
+      "username": "123",
+      "password": "scrypt:32768:8:1$dFMy4iusF814zSBO$dcb1fa27990ffdc0d47aca0a2286861bccd1e00c0f6d042325518a476f46dc1f46df8b8a5ef42d40f042e12a1b32e647bfa87ffbb4f459a71e40896cce56ccc3"
+    }
+  ]
+}

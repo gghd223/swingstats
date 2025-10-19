@@ -1,0 +1,48 @@
+{
+  "games": [
+    {
+      "holes": [
+        {
+          "par": 4,
+          "score": 0
+        },
+        {
+          "par": 4,
+          "score": 0
+        },
+        {
+          "par": 4,
+          "score": 0
+        },
+        {
+          "par": 4,
+          "score": 0
+        },
+        {
+          "par": 4,
+          "score": 0
+        },
+        {
+          "par": 4,
+          "score": 0
+        },
+        {
+          "par": 4,
+          "score": 0
+        },
+        {
+          "par": 4,
+          "score": 0
+        },
+        {
+          "par": 4,
+          "score": 0
+        }
+      ],
+      "name": "Game on 19/10/2025, 18:10:16",
+      "par_total": 36,
+      "score_total": 0,
+      "handicap": -72.0
+    }
+  ]
+}
